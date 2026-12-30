@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORTUNA | Beyond Ordinary</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #080808;
+            color: white;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #080808;
+            border-bottom: 1px solid #222;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            color: #d4af37;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .menu a:hover {
+            color: #d4af37;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            background:
+                radial-gradient(circle at center, #242016, #080808 65%);
+        }
+
+        .hero h1 {
+            font-size: clamp(55px, 12vw, 120px);
+            letter-spacing: 15px;
+            color: #d4af37;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 17px;
+            letter-spacing: 3px;
+            margin: 20px 0 35px;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            border: 1px solid #d4af37;
+            color: #d4af37;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #d4af37;
+            color: black;
+        }
+
+        /* ABOUT */
+
+        .about {
+            padding: 100px 10%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 35px;
+            color: #d4af37;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+            color: #aaa;
+        }
+
+        /* SERVICES */
+
+        .services {
+            padding: 80px 8%;
+            background: #101010;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 45px;
+        }
+
+        .card {
+            background: #181818;
+            border: 1px solid #333;
+            padding: 40px 25px;
+            width: 280px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #d4af37;
+        }
+
+        .card h3 {
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #999;
+            line-height: 1.7;
+        }
+
+        /* CONTACT */
+
+        .contact {
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .contact p {
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #222;
+            color: #777;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .menu a {
+                margin: 0 8px;
+                font-size: 12px;
+            }
+
+            .hero h1 {
+                letter-spacing: 5px;
+            }
+
+            .hero p {
+                font-size: 12px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+        <div class="logo">FORTUNA.</div>
+
+        <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+        <h1>FORTUNA</h1>
+
+        <p>BEYOND ORDINARY, BEYOND LIMITS.</p>
+
+        <a href="#about" class="btn">EXPLORE NOW</a>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+        <h2 class="section-title">ABOUT FORTUNA</h2>
+
+        <p>
+            Fortuna represents ambition, discipline, and the courage
+            to create something extraordinary. We believe that success
+            is not simply a destination, but a journey built through
+            consistency, knowledge, and determination.
+        </p>
+    </section>
+
+    <!-- SERVICES -->
+
+    <section class="services" id="services">
+
+        <h2 class="section-title">OUR VISION</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <h3>INNOVATION</h3>
+                <p>
+                    Creating new ideas and developing solutions
+                    for a better future.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>DISCIPLINE</h3>
+                <p>
+                    Building strong habits through consistency
+                    and commitment.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>EXCELLENCE</h3>
+                <p>
+                    Striving to improve and achieve meaningful
+                    results in everything we do.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">THE FUTURE STARTS NOW.</h2>
+
+        <p>
+            Think bigger. Work smarter. Build your future.
+        </p>
+
+        <a href="#home" class="btn">BACK TO TOP</a>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        &copy; 2026 FORTUNA. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
